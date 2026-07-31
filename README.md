@@ -87,7 +87,7 @@ MQTTX Tauri 是对 [EMQ MQTTX](https://github.com/emqx/MQTTX) 桌面客户端的
 
 ```bash
 # 克隆仓库
-git clone <repository-url>
+git clone https://github.com/Yiranjimo/MQTTX-Tauri.git
 cd mqttx-tauri
 
 # 安装依赖
@@ -150,25 +150,6 @@ mqttx-tauri/
 └── tsconfig.json                 # TypeScript 配置
 ```
 
-## 🖥️ 界面预览
-
-### 连接管理与消息收发
-
-<p align="center">
-  <img src="docs/screenshots/layout-wide.png" alt="Connections & Messaging" width="100%" />
-</p>
-
-### 暗色主题
-
-<p align="center">
-  <img src="docs/screenshots/verify-darktheme.png" alt="Dark Theme" width="100%" />
-</p>
-
-###多窗口 & 订阅管理
-
-<p align="center">
-  <img src="docs/screenshots/verify-multiwindow.png" alt="Multi-window" width="100%" />
-</p>
 
 ## 🛠️ 技术栈
 
@@ -190,8 +171,6 @@ mqttx-tauri/
 ## 🤝 贡献
 
 欢迎提交 Issue 和 Pull Request！
-
-1. 
 
 ## 📄 许可证
 
