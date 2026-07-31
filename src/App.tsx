@@ -3,6 +3,7 @@ import { App as AntApp, ConfigProvider, theme as antdTheme } from 'antd'
 import zhCN from 'antd/locale/zh_CN'
 import enUS from 'antd/locale/en_US'
 import { useTranslation } from 'react-i18next'
+import TitleBar from './components/TitleBar'
 import Sidebar, { type PageKey } from './components/Sidebar'
 import ConnectionsPage from './pages/ConnectionsPage'
 import ScriptsPage from './pages/ScriptsPage'
@@ -55,22 +56,25 @@ export default function App() {
       }}
     >
       <AntApp>
-        <div className="app-shell">
-          <Sidebar page={page} onChange={setPage} />
-          <main className="app-main">
-            {ready && (
-              <>
-                <div style={{ display: page === 'connections' ? 'contents' : 'none' }}>
-                  <ConnectionsPage />
-                </div>
-                {page === 'scripts' && <ScriptsPage />}
-                {page === 'log' && <LogPage />}
-                {page === 'copilot' && <CopilotPage />}
-                {page === 'settings' && <SettingsPage />}
-                {page === 'about' && <AboutPage />}
-              </>
-            )}
-          </main>
+        <div className="app-container">
+          <TitleBar />
+          <div className="app-shell">
+            <Sidebar page={page} onChange={setPage} />
+            <main className="app-main">
+              {ready && (
+                <>
+                  <div style={{ display: page === 'connections' ? 'contents' : 'none' }}>
+                    <ConnectionsPage />
+                  </div>
+                  {page === 'scripts' && <ScriptsPage />}
+                  {page === 'log' && <LogPage />}
+                  {page === 'copilot' && <CopilotPage />}
+                  {page === 'settings' && <SettingsPage />}
+                  {page === 'about' && <AboutPage />}
+                </>
+              )}
+            </main>
+          </div>
         </div>
       </AntApp>
     </ConfigProvider>

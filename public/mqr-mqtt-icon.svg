@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">MQR MQTT client icon</title>
+  <desc id="desc">A mint green and white geek-style communication icon built from the letters m, q and r.</desc>
+  <defs>
+    <linearGradient id="mint" x1="160" y1="108" x2="858" y2="902" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#72F6D2"/>
+      <stop offset="1" stop-color="#23CFA7"/>
+    </linearGradient>
+    <filter id="glow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1024" height="1024" rx="228" fill="#F9FFFD"/>
+  <rect x="42" y="42" width="940" height="940" rx="194" fill="none" stroke="#D9F9EE" stroke-width="20"/>
+  <!-- signal packets -->
+  <g fill="none" stroke="#23CFA7" stroke-linecap="round" stroke-width="26" opacity=".85">
+    <path d="M190 351c0-74 60-134 134-134"/>
+    <path d="M156 352c0-93 75-168 168-168" opacity=".42"/>
+    <path d="M834 673c0 74-60 134-134 134"/>
+    <path d="M868 672c0 93-75 168-168 168" opacity=".42"/>
+  </g>
+  <!-- m: message ingress -->
+  <path d="M190 632V441c0-20 16-36 36-36s36 16 36 36v14c27-35 60-52 98-52 42 0 75 19 98 56 29-37 64-56 106-56 77 0 130 55 130 145v184c0 20-16 36-36 36s-36-16-36-36V555c0-47-23-75-61-75-41 0-68 33-68 85v167c0 20-16 36-36 36s-36-16-36-36V555c0-47-23-75-61-75-41 0-68 33-68 85v167c0 20-16 36-36 36s-36-16-36-36Z" fill="url(#mint)"/>
+  <!-- q: acknowledgement loop -->
+  <path d="M681 401a143 143 0 1 1 0 286 143 143 0 0 1 0-286Zm0 73a70 70 0 1 0 0 140 70 70 0 0 0 0-140Z" fill="#102F31"/>
+  <path d="M735 638l93 94c14 14 14 37 0 51-14 14-37 14-51 0l-94-93z" fill="#102F31"/>
+  <!-- r: routed outgoing line -->
+  <path d="M702 773V603c0-20 16-36 36-36s36 16 36 36v17c17-34 45-53 82-53 20 0 36 16 36 36s-16 36-36 36c-52 0-82 35-82 95v39c0 20-16 36-36 36s-36-16-36-36Z" fill="#23CFA7"/>
+  <!-- center broker / terminal node -->
+  <g filter="url(#glow)">
+    <circle cx="683" cy="544" r="18" fill="#fff"/>
+    <circle cx="683" cy="544" r="34" fill="none" stroke="#72F6D2" stroke-width="8"/>
+  </g>
+  <g fill="#23CFA7">
+    <circle cx="148" cy="385" r="12"/><circle cx="181" cy="303" r="12"/><circle cx="779" cy="839" r="12"/><circle cx="846" cy="748" r="12"/>
+  </g>
+</svg>

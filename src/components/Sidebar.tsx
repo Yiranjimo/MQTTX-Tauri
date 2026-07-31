@@ -45,7 +45,6 @@ export default function Sidebar({
 
   return (
     <nav className="sidebar">
-      <div className="logo-dot">MX</div>
       {render(items)}
       <div className="spacer" />
       {render(bottomItems)}

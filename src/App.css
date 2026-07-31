@@ -17,10 +17,99 @@ body[data-theme='dark'] {
   color: rgba(255, 255, 255, 0.85);
 }
 
-.app-shell {
+/* custom title bar */
+.titlebar {
+  height: 36px;
   display: flex;
+  align-items: center;
+  justify-content: space-between;
+  user-select: none;
+  flex-shrink: 0;
+  -webkit-app-region: drag;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.12);
+}
+
+body[data-theme='light'] .titlebar {
+  background: #fafafa;
+}
+
+body[data-theme='dark'] .titlebar {
+  background: #1a1a1a;
+}
+
+.titlebar-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-left: 14px;
+  pointer-events: none;
+}
+
+.titlebar-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.titlebar-text {
+  font-size: 12px;
+  font-weight: 600;
+  opacity: 0.75;
+  letter-spacing: 0.3px;
+}
+
+.titlebar-controls {
+  display: flex;
+  height: 100%;
+  -webkit-app-region: no-drag;
+}
+
+.titlebar-btn {
+  width: 46px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  outline: none;
+  padding: 0;
+  transition: background 0.12s;
+}
+
+body[data-theme='light'] .titlebar-btn:hover {
+  background: rgba(0, 0, 0, 0.06);
+}
+
+body[data-theme='dark'] .titlebar-btn:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.titlebar-btn.close:hover {
+  background: #e81123;
+  color: #fff;
+}
+
+.titlebar-btn.close:active {
+  background: #bf0f1d;
+  color: #fff;
+}
+
+/* app layout container */
+.app-container {
+  display: flex;
+  flex-direction: column;
   height: 100vh;
   width: 100vw;
+}
+
+.app-shell {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  width: 100%;
 }
 
 .app-main {
@@ -39,20 +128,6 @@ body[data-theme='dark'] {
   padding: 12px 0;
   gap: 4px;
   border-right: 1px solid rgba(128, 128, 128, 0.15);
-}
-
-.sidebar .logo-dot {
-  width: 34px;
-  height: 34px;
-  border-radius: 10px;
-  background: linear-gradient(135deg, #34c388, #0d9d75);
-  margin-bottom: 12px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: #fff;
-  font-weight: 700;
-  font-size: 15px;
 }
 
 .sidebar .nav-btn {
