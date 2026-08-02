@@ -336,6 +336,7 @@ export default function ConnectionsPage() {
             id: uuid(),
             topic: topics[i],
             alias: aliases[i] ?? '',
+            color: randomSubColor(),
           })
         }
       } else if (editOriginal.current) {
